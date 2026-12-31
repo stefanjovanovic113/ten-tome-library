@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+
+- Access rules are enforced by Supabase row-level security; the browser queries Supabase directly (no server functions), and signed-in pages live under `src/routes/_authenticated/` (client-rendered). Why: the session is stored in the browser.
+- Pages are route files; shared UI is in `src/components`, hooks in `src/hooks`, queries and validation schemas in `src/lib`. Why: keeps data access and rules testable apart from screens.
