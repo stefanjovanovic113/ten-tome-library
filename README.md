@@ -27,8 +27,8 @@ The app uses three tables: `profiles`, `books` and `loans`. Row Level Security i
 ## Installation
 
 ```bash
-git clone [link ka repozitorijumu]
-cd [ime-repozitorijuma]
+git clone https://github.com/stefanjovanovic-dev/ten-tome-library
+cd ten-tome-library
 npm install
 npm run dev
 ```
