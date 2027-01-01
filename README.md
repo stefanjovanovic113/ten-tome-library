@@ -1,26 +1,26 @@
-# Ten Tome Library
+# LibraryHub
 
-Implement exactly the screenshot and nothing else
+A small web app for tracking book loans in a library. Members can register, log in, record borrowed books and see which books each member has borrowed.
 
-This project was built with [Lovable](https://lovable.dev).
+Live demo: https://ten-tome-library.lovable.app/
 
-**Live app**: https://ten-tome-library.lovable.app
+## Features
+- Registration, login and logout (Supabase Auth)
+- Form for recording a book loan
+- List of all members
+- Member details page with the list of borrowed books
+- Loading, empty and error states
 
-## Build with Lovable
+## Tech stack
+React, Vite, Tailwind CSS, Supabase (PostgreSQL and authentication). Built with Lovable.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c047a532-7694-4ead-83fd-17125546f63e).
+## Database
+Tables: profiles, books, loans (Row Level Security enabled).
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Run locally
+1. npm install
+2. Create a .env file based on .env.example
+3. npm run dev
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Author
+Stefan Jovanović - https://github.com/stefanjovanovic113
